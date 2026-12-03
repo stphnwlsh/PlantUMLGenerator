@@ -1,7 +1,7 @@
 # PlantUML Generator
 
-[![Build](https://github.com/stphnwlsh/PlantUMLGenerator/actions/workflows/build.yml/badge.svg)](https://github.com/stphnwlsh/PlantUMLGenerator/actions/workflows/build.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Build Pipeline](https://img.shields.io/github/actions/workflow/status/stphnwlsh/PlantUMLGenerator/build.yml?branch=main&label=Build%20Pipeline&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/PlantUMLGenerator/actions/workflows/build.yml)
+[![License](https://img.shields.io/github/license/stphnwlsh/PlantUMLGenerator?label=License&style=for-the-badge)](LICENSE)
 
 Diagrams as code, without installing Java, Graphviz or PlantUML on your machine. Write `.puml` files, run one script, get PNG and SVG images next to them. Docker does the rest, and it doesn't complain about it.
 
